@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — American English at Work</title>
+<meta name="description" content="Contact American English at Work: ask a question, suggest a topic, or report a mistake in an article.">
+<meta property="og:title" content="Contact — American English at Work">
+<meta property="og:description" content="Contact American English at Work: ask a question, suggest a topic, or report a mistake in an article.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/forms.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">American English <span>at Work</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap-narrow">
+    <h1>Contact</h1>
+    <p>Questions about an article, a topic you'd like covered, or a mistake you spotted? Send a message — it's saved and I'll read it.</p>
+
+    <form class="contact-form" action="#" method="post">
+      <div class="form-row">
+        <label for="contact-name">Your name</label>
+        <input type="text" id="contact-name" name="name" required autocomplete="name">
+      </div>
+      <div class="form-row">
+        <label for="contact-email">Your email</label>
+        <input type="email" id="contact-email" name="email" required autocomplete="email">
+      </div>
+      <div class="form-row">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" required></textarea>
+      </div>
+      <button type="submit">Send message</button>
+      <p class="form-status" hidden></p>
+    </form>
+    <p class="form-note">The form opens your email app with the message ready to send.</p>
+
+    <p>You can also email me directly at <a href="mailto:aqilashah955@gmail.com">aqilashah955@gmail.com</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 American English at Work</span>
+    <span><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="index.html">Home</a></span>
+  </div>
+</footer>
+</body>
+</html>
