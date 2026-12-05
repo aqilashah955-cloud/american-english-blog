@@ -5,7 +5,7 @@ category: Daily Life
 excerpt: "Color or colour? Pants or trousers? 'Did you eat yet?' or 'Have you eaten yet?' The 25 American vs British English differences that actually cause confusion in the US — spelling, words, and grammar, with real examples."
 description: "25 American English vs British English differences that confuse learners in the US: spelling, everyday words, and grammar — with US examples for work, school, and daily life."
 date: 2026-12-04
-status: draft
+status: published
 ---
 
 # American English vs British English: 25 Differences That Confuse Learners (with US Examples)
