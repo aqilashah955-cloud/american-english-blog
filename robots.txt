@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Add the Sitemap line once the site has a domain:
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: https://american-english-blog.vercel.app/sitemap.xml
