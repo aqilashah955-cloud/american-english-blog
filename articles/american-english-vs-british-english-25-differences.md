@@ -16,6 +16,8 @@ None of this is wrong English. It is American English. British English spells so
 
 Learn the American side. You do not need to forget the British side; you just need to know which one Americans expect.
 
+🎥 Watch the short version: [Color or Colour? — American vs British English](https://youtube.com/shorts/nNRQxnwYPWQ) — the first 3 spelling differences in 26 seconds.
+
 ## Spelling: 6 differences
 
 American spelling is usually shorter. The most common pattern: American English drops the "u" and uses "-ize" and "-er" where British English uses "-ise" and "-re".
